@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Bank-Confirm Transaction</title>
+  <link rel="stylesheet" href="css/index.css" />
+  <script src="scripts/index.js" defer></script>
+</head>
+
+<body>
+  <h2>Confirm Transaction</h2>
+
+  <!--Add Password input field-->
+  <form id="PasswordField">
+    <label for="password">Your Password:</label>
+    <input type="password" id="passW" name="pwd">
+  </form>
+
+  <form id="CustomerDetails">
+    <fieldset id="authentication_fs">
+      <legend>Authentication Code (6 digits)</legend>
+      <input type="text" class="AuthenticationCode" id="code1" maxlength="2" size="2"> -
+      <input type="text" class="AuthenticationCode" id="code2" maxlength="2" size="2"> -
+      <input type="text" class="AuthenticationCode" id="code3" maxlength="2" size="2">
+    </fieldset>
+
+    <input type=" submit" value="Click to send">
+
+    <input type="submit" id="submitBtn" value="Confirm Transaction"/>
+  </form>
+</body>
+
+</html>
+
+<!--B. Add a new Password input field to the HTML page as shown 
+below and set the input focus to your new input field when the
+ page is loaded into a browser /-->
+
